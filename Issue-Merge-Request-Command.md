@@ -25,5 +25,5 @@ Using `--single` option is non interactive. If multiple MR's are present, then t
 
 ## Help
 
-`dogit issue:clone --help`
+`dogit issue:mr --help`
 
