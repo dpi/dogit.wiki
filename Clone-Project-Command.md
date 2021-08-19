@@ -1,8 +1,8 @@
-`dogit project:clone PROJECT DIRECTORY`
+`dogit project:clone PROJECT [DIRECTORY]`
 
 This command will clone a project from its main repository.
 
-`DIRECTORY` must not be an existing directory or repository.
+`DIRECTORY` must not be an existing directory or repository. If argument is omitted the name of the project will be used as the directory name.
 
 ## Examples
 
