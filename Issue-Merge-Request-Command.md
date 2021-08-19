@@ -2,7 +2,7 @@
 
 This command will either fetch and checkout or clone a merge request branch. The issue ID as found in the URL of an issue must be known. Alternatively you can clone by project name instead with the [Project Merge Request Command](Project-Merge-Request-Command).
 
-When the target directory is already a repository, a fetch and checkout will be initiated. Otherwise if the target directory is not a repository, then a clone will be initiated. Use directory `.` for current working directory.
+When the target directory is already a repository, a fetch and checkout will be initiated. Otherwise if the target directory is not a repository, then a clone will be initiated. Omit directory argument or use `.` for current working directory.
 
 ## Examples
 
