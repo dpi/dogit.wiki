@@ -2,7 +2,7 @@
 
 ## Notice
 
-You will need to manually `git fetch` all branches the conversion command will need to interact with! [See also dpi/dogit#47
+You will need to manually `git fetch` all branches the conversion command will need to interact with! See also #47
 
 ## Examples
 
